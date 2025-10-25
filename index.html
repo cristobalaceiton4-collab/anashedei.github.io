@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Brillante</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    
+    <i class="bi bi-battery-full icono-esquina"></i>
+
+    <header>
+        <h1 id="tituloBrillante" class="animacion-latido">Hola</h1>
+    </header>
+    
+    <main>
+        <button onclick="mostrarOcultarImagen()">Tócame</button>
+        
+        <div class="espacio"></div>
+
+        <img id="miImagen" src="https://cdn.discordapp.com/attachments/1205345111135887430/1431733491426529320/20251025_165726.jpg?ex=68fe7d38&is=68fd2bb8&hm=6c83de1b978869aaefe3bfd7bfd753b101dc6043600a44be791676969f1ca58d" alt="Mi Foto Secreta" class="imagen-oculta">
+        
+    </main>
+    
+    <footer>
+        <h2>Fin de la página 😎</h2>
+    </footer>
+
+    <script>
+        function mostrarOcultarImagen() {
+            var imagen = document.getElementById("miImagen");
+            var boton = document.querySelector("button");
+            
+            // Usa classList.toggle() para añadir/quitar la clase 'imagen-oculta'
+            imagen.classList.toggle("imagen-oculta");
+            
+            // Cambia el texto del botón basado en el estado
+            if (imagen.classList.contains("imagen-oculta")) {
+                boton.textContent = "Tócame";
+            } else {
+                boton.textContent = "Ocultar Foto"; 
+            }
+        }
+    </script>
+</body>
+</html>
